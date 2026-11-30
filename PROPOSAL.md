@@ -35,3 +35,4 @@ To improve collaboration, transparency, and accountability in university group p
 2. **Task Management & Deadlines (CRUD / REST API):** Creating, assigning, updating, and tracking tasks with clear deadlines and responsible members.
 3. **Submission & Review Flow:** Uploading deliverables or PR links as proof of work, allowing team leaders to approve or request revisions.
 4. **Role-Based Access & Contribution Tracking (Authentication):** Separate flows for Students, Team Leaders, and Instructors/TAs with automated contribution logs.
+5. Repo Link : https://github.com/shimaa-2007/squad-SynQ-capstone-backup/pull/1/changes
